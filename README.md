@@ -6,6 +6,8 @@
 
 OpenHeretic is an independent directory of projects and research on model behavior. It is not affiliated with Heretic or its original maintainers.
 
+Heretic means someone who challenges established views. OpenHeretic carries that spirit into model-behavior research through open methods, traceable sources, and reproducible evidence.
+
 ## Website
 
 The site is a static, bilingual (English and Simplified Chinese) directory and research resource.

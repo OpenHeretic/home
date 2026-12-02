@@ -1,6 +1,6 @@
 # OpenHeretic website — validation report
 
-**Build:** v1.0.3 baseline with responsive typography refinements
+**Build:** v1.0.5 release candidate
 
 **Validation date:** 2026-12-02
 
@@ -21,6 +21,7 @@
 | Footer content | PASS | Purpose link resolves to `#principles` in both locales; contact email uses a mailto link; tribute statement is localized; source notes are not displayed |
 | Typography and locale wiring | PASS | Chinese-specific styles use a locale-range selector matching `zh-CN`; Noto Sans SC is loaded and responsive heading scales are defined |
 | Responsive reading sizes | PASS | Core copy uses a 16px+ fluid base; supporting descriptions are generally 13–16px on narrow screens, with fluid heading scales and 44px primary action/filter targets |
+| Readability and meaning block | PASS | Desktop and mobile navigation, brand subtitles, ticker, cards, calculator, principles, and footer use larger minimum text sizes; the approved bilingual OpenHeretic meaning block is present under Principles |
 | Contact localization | PASS | The email label switches between English and Chinese; the address is presented as a dedicated mail link |
 | Published domain | PASS | `https://openheretic.com/` redirects to `https://www.openheretic.com/`; the site returns HTTP 200 over HTTPS |
 | Security policy | PASS | Content Security Policy restricts scripts, styles, fonts, objects, base URLs, and form targets; Referrer Policy disables referrer disclosure |

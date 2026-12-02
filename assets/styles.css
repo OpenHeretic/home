@@ -51,6 +51,135 @@ html:lang(zh) .hero-lead{font-size:16px;line-height:1.9}
 html:lang(zh) .section-heading h2{font-size:clamp(34px,3.7vw,48px);line-height:1.35}
 @media(max-width:600px){h1{font-size:clamp(39px,10.5vw,52px);line-height:1.14}.hero-lead{font-size:15px;line-height:1.8}.section-heading h2{font-size:clamp(32px,8.8vw,42px);line-height:1.28}html:lang(zh) h1{font-size:clamp(34px,9vw,44px);line-height:1.38}html:lang(zh) .hero-lead{font-size:15px;line-height:1.9}html:lang(zh) .section-heading h2{font-size:clamp(30px,8vw,38px);line-height:1.4}.footer-email{min-height:42px;font-size:12px}}
 
+.meaning-card{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start;margin-top:38px;padding:24px 26px;border:1px solid var(--line-strong);border-radius:12px;background:linear-gradient(135deg,var(--accent-soft),var(--surface));box-shadow:0 16px 40px rgba(0,0,0,.08)}
+.meaning-kicker{font:700 12px/1.5 "DM Mono",monospace;letter-spacing:.12em;color:var(--accent);padding-top:3px}
+.meaning-card p{font-size:clamp(17px,1.25vw,20px);line-height:1.65;margin:0;color:var(--text);font-weight:600;letter-spacing:-.02em}
+html:lang(zh) .meaning-card p{font-family:"Noto Sans SC","DM Sans",sans-serif;font-weight:600;line-height:1.8;letter-spacing:0}
+
+/* Final responsive readability pass */
+.brand-name{font-size:15px}
+.brand-name small{font-size:9px;line-height:1.4}
+.desktop-nav a,.mobile-nav a{font-size:14px}
+.language-switch,.lang-btn{font-size:12px}
+.palette-select{font-size:12px}
+.announcement,.announcement-link{font-size:12px}
+.announcement-inner{min-height:38px}
+.eyebrow,.section-index,.tool-label,.ticker-inner>span,.directory-title,.audit-eyebrow,.closing-copy .section-index{font-size:11px}
+.hero-proofline{font-size:12px;line-height:1.65}
+.hero-bottom{font-size:11px}
+.ticker-items{font-size:11px}
+.heading-aside p,.section-intro{font-size:16px}
+.text-link,.filter-btn,.card-link,.footer-links a,.closing-text-link{font-size:13px}
+.search-box input{font-size:14px}
+.project-topline{font-size:11px}
+.project-card>p{font-size:15px}
+.tag-row span,.research-tags span{font-size:10px}
+.project-meta small{font-size:10px}
+.project-meta strong{font-size:13px}
+.directory-note{font-size:13px}
+.feature-kicker,.research-number{font-size:11px}
+.research-item p,.research-feature>p{font-size:15px}
+.board-eyebrow,.metric-index,.result-kicker,.calculator-chip,.range-labels{font-size:11px}
+.evaluation-metric h4{font-size:16px}
+.evaluation-metric p{font-size:14px}
+.evaluation-metric small{font-size:12px}
+.board-footnote{font-size:13px}
+.methodology-points span{font-size:12px}
+.field-group label{font-size:14px}
+.field-group select,.field-group input[type=number]{font-size:16px}
+.calculator-note p,.result-caveat,.result-row,.result-caption{font-size:14px}
+.principle-card h3{font-size:17px}
+.principle-card p,.audit-levels p,.audit-status-list span{font-size:14px}
+.closing-copy p{font-size:15px}
+.closing-serial span{font-size:10px}
+.footer-description p{font-size:14px}
+.footer-description>span{font-size:10px}
+.footer-links a{min-height:44px}
+.footer-bottom{font-size:12px}
+.footer-contact-label{font-size:11px}
+.footer-email{font-size:14px}
+.toast,.field-error{font-size:14px}
+
+@media(max-width:1050px){
+  .desktop-nav a{font-size:13px}
+  .brand-name small{font-size:8px}
+  .ticker-items{font-size:10px}
+  .principle-card p{font-size:13px}
+  .footer-bottom{font-size:11px}
+}
+
+@media(max-width:850px){
+  .meaning-card{grid-template-columns:1fr;gap:12px}
+  .project-grid{align-items:stretch}
+  .project-card>p{font-size:15px}
+  .evaluation-metric p{font-size:13px}
+  .evaluation-metric small{font-size:11px}
+  .audit-status-list span{font-size:12px}
+  .footer-links a{font-size:13px}
+}
+
+@media(max-width:600px){
+  .container{width:calc(100% - 32px)}
+  .brand-name{font-size:13px}
+  .brand-name small{font-size:8px}
+  .language-switch,.lang-btn{font-size:11px}
+  .header-actions{gap:5px}
+  .palette-select{font-size:0}
+  .announcement-inner{min-height:44px;font-size:11px;line-height:1.5}
+  .announcement-link{font-size:11px}
+  .eyebrow,.section-index,.tool-label{font-size:10px}
+  .hero-proofline{font-size:11px}
+  .hero-bottom{font-size:10px}
+  .ticker-inner{min-height:68px}
+  .ticker-inner>span{font-size:10px}
+  .ticker-items{font-size:10px}
+  .heading-aside p,.section-intro{font-size:15px}
+  .directory-title{font-size:10px}
+  .filter-btn{font-size:13px}
+  .search-box{height:48px}
+  .search-box input{font-size:16px}
+  .project-topline{font-size:10px}
+  .project-card>p{font-size:15px}
+  .tag-row span,.research-tags span{font-size:10px}
+  .project-meta small{font-size:10px}
+  .project-meta strong{font-size:12px}
+  .directory-note{font-size:12px}
+  .research-feature>p,.research-item p{font-size:14px}
+  .research-item h3{font-size:16px}
+  .feature-kicker{font-size:10px}
+  .board-header h3{font-size:18px}
+  .board-stamp{font-size:9px}
+  .evaluation-metric h4{font-size:14px}
+  .evaluation-metric p{font-size:13px}
+  .evaluation-metric small{font-size:11px}
+  .board-footnote{font-size:12px}
+  .methodology-title{font-size:10px}
+  .methodology-points span{font-size:11px}
+  .calculator-heading h3{font-size:21px}
+  .calculator-chip{font-size:9px}
+  .field-group label{font-size:13px}
+  .field-group select,.field-group input[type=number]{height:46px;font-size:16px}
+  .range-labels{font-size:11px}
+  .calculator-note p,.result-caveat,.result-row,.result-caption{font-size:13px}
+  .principle-card h3{font-size:15px}
+  .principle-card p{font-size:13px}
+  .audit-eyebrow{font-size:10px}
+  .audit-levels p{font-size:13px}
+  .audit-status-list span{font-size:11px}
+  .meaning-card{margin-top:28px;padding:20px 18px}
+  .meaning-kicker{font-size:10px}
+  .meaning-card p{font-size:16px;line-height:1.75}
+  .closing-copy p{font-size:14px}
+  .closing-serial span{font-size:9px}
+  .footer-description p{font-size:13px}
+  .footer-description>span{font-size:9px}
+  .footer-links a{font-size:13px}
+  .footer-bottom{font-size:11px}
+  .footer-contact-label{font-size:10px}
+  .footer-email{font-size:13px}
+  .sources-line{font-size:9px}
+}
+
 :root{--reading-size:clamp(1rem,.97rem + .18vw,1.125rem)}
 body{font-size:var(--reading-size);line-height:1.75}
 .announcement,.announcement-link{font-size:.75rem}
