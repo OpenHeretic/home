@@ -1,6 +1,6 @@
 # OpenHeretic website — validation report
 
-**Build:** v1.0.5 release candidate
+**Build:** v1.0.6 release candidate
 
 **Validation date:** 2026-12-02
 
@@ -19,7 +19,9 @@
 | Local HTTP smoke test | PASS | `/`, CSS, JS, favicon, social card, robots.txt, sitemap.xml all returned HTTP 200 |
 | Interaction smoke test | PASS | Lightweight DOM harness checked calculator bounds and error states, localized control labels, Escape/focus behavior, and filter state |
 | Footer content | PASS | Purpose link resolves to `#principles` in both locales; contact email uses a mailto link; tribute statement is localized; source notes are not displayed |
-| Typography and locale wiring | PASS | Chinese-specific styles use a locale-range selector matching `zh-CN`; Noto Sans SC is loaded and responsive heading scales are defined |
+| Typography and locale wiring | PASS | Chinese-specific styles use a locale-range selector matching `zh-CN`; Noto Sans SC is loaded and desktop/mobile heading and supporting text scales are defined |
+| Compact copy and footer wrapping | PASS | Footer descriptions are shortened to “Model behavior research and tools.” / “模型行为研究与工具。” and no longer force a split line on desktop |
+| Real-browser responsive verification | PASS | Chromium verified English and Chinese at 1440x900, 768x1024, 390x844, and 320x568; no page-level horizontal overflow, and the calculator becomes one column on mobile |
 | Responsive reading sizes | PASS | Core copy uses a 16px+ fluid base; supporting descriptions are generally 13–16px on narrow screens, with fluid heading scales and 44px primary action/filter targets |
 | Readability and meaning block | PASS | Desktop and mobile navigation, brand subtitles, ticker, cards, calculator, principles, and footer use larger minimum text sizes; the approved bilingual OpenHeretic meaning block is present under Principles |
 | Contact localization | PASS | The email label switches between English and Chinese; the address is presented as a dedicated mail link |

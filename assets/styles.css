@@ -100,6 +100,11 @@ html:lang(zh) .meaning-card p{font-family:"Noto Sans SC","DM Sans",sans-serif;fo
 .footer-email{font-size:14px}
 .toast,.field-error{font-size:14px}
 
+.footer-description p{max-width:360px;white-space:nowrap}
+.footer-description>span{line-height:1.7}
+html:lang(zh) .footer-description p{font-size:14px;letter-spacing:0}
+html:lang(zh) .footer-description>span{font-family:"Noto Sans SC","DM Sans",sans-serif;letter-spacing:.02em}
+
 @media(max-width:1050px){
   .desktop-nav a{font-size:13px}
   .brand-name small{font-size:8px}
@@ -172,12 +177,28 @@ html:lang(zh) .meaning-card p{font-family:"Noto Sans SC","DM Sans",sans-serif;fo
   .closing-copy p{font-size:14px}
   .closing-serial span{font-size:9px}
   .footer-description p{font-size:13px}
+  .footer-description p{max-width:none;white-space:normal}
   .footer-description>span{font-size:9px}
   .footer-links a{font-size:13px}
   .footer-bottom{font-size:11px}
   .footer-contact-label{font-size:10px}
   .footer-email{font-size:13px}
   .sources-line{font-size:9px}
+  .calculator-card{grid-template-columns:minmax(0,1fr)!important}
+  .calculator-main{width:100%;min-width:0}
+  .calculator-form{grid-template-columns:minmax(0,1fr)!important}
+  .field-group{min-width:0}
+  .custom-field,.field-range{grid-column:1}
+  .range-heading,.range-labels{min-width:0}
+}
+
+@media(max-width:360px){
+  .theme-control{display:none}
+  .header-actions{gap:4px}
+  .brand-name{font-size:12px}
+  .brand-name small{font-size:7px}
+  .ticker-items span:nth-of-type(n+2),.ticker-items i:nth-of-type(n+1){display:none}
+  .ticker-items span:first-of-type{display:block}
 }
 
 :root{--reading-size:clamp(1rem,.97rem + .18vw,1.125rem)}
