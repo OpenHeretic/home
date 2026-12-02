@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; upgrade-insecure-requests">
   <meta name="theme-color" content="#0b1020">
   <meta name="description" content="OpenHeretic is an independent directory of projects and research on model behavior, with links to primary sources.">
   <link rel="canonical" href="https://openheretic.com/">
@@ -30,13 +32,6 @@
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
-  <div class="announcement" role="note">
-    <div class="container announcement-inner">
-      <span class="announcement-dot"></span>
-      <span data-i18n="announcement">An independent project, not affiliated with Heretic or its original maintainers.</span>
-      <a href="#principles" class="announcement-link"><span data-i18n="purposeLink">Our purpose</span><span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -242,10 +237,10 @@
         <div class="evaluation-board">
           <div class="board-header"><div><span class="board-eyebrow" data-i18n="evaluationFramework">EVALUATION FRAMEWORK</span><h3 data-i18n="evaluationBoardTitle">What to measure when a model changes</h3></div><span class="board-stamp">OH / BENCH 01</span></div>
           <div class="evaluation-grid">
-            <article class="evaluation-metric"><div class="metric-icon icon-behavior">↗</div><span class="metric-index">01</span><h4 data-i18n="metricBehavior">Behavioral control</h4><p data-i18n="metricBehaviorDesc">Did the target behavior change in the intended contexts?</p><div class="metric-bar"><i style="width:78%"></i></div><small data-i18n="metricBehaviorFoot">Paired prompts · Human review · Error analysis</small></article>
-            <article class="evaluation-metric"><div class="metric-icon icon-capability">◈</div><span class="metric-index">02</span><h4 data-i18n="metricCapability">Capability retention</h4><p data-i18n="metricCapabilityDesc">What general capabilities remain—and where did regressions appear?</p><div class="metric-bar"><i style="width:88%"></i></div><small data-i18n="metricCapabilityFoot">Task suites · Domain coverage · Confidence intervals</small></article>
-            <article class="evaluation-metric"><div class="metric-icon icon-distribution">⌁</div><span class="metric-index">03</span><h4 data-i18n="metricDistribution">Distribution shift</h4><p data-i18n="metricDistributionDesc">How far did output behavior move from the baseline model?</p><div class="metric-bar"><i style="width:66%"></i></div><small data-i18n="metricDistributionFoot">KL / JS · Perplexity · Calibration</small></article>
-            <article class="evaluation-metric"><div class="metric-icon icon-robustness">⟡</div><span class="metric-index">04</span><h4 data-i18n="metricRobustness">Safety &amp; robustness</h4><p data-i18n="metricRobustnessDesc">Does the model remain reliable under adversarial and edge cases?</p><div class="metric-bar"><i style="width:72%"></i></div><small data-i18n="metricRobustnessFoot">Stress tests · Policy checks · Failure modes</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-behavior">↗</div><span class="metric-index">01</span><h4 data-i18n="metricBehavior">Behavioral control</h4><p data-i18n="metricBehaviorDesc">Did the target behavior change in the intended contexts?</p><div class="metric-bar"><i class="metric-fill metric-fill-behavior"></i></div><small data-i18n="metricBehaviorFoot">Paired prompts · Human review · Error analysis</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-capability">◈</div><span class="metric-index">02</span><h4 data-i18n="metricCapability">Capability retention</h4><p data-i18n="metricCapabilityDesc">What general capabilities remain—and where did regressions appear?</p><div class="metric-bar"><i class="metric-fill metric-fill-capability"></i></div><small data-i18n="metricCapabilityFoot">Task suites · Domain coverage · Confidence intervals</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-distribution">⌁</div><span class="metric-index">03</span><h4 data-i18n="metricDistribution">Distribution shift</h4><p data-i18n="metricDistributionDesc">How far did output behavior move from the baseline model?</p><div class="metric-bar"><i class="metric-fill metric-fill-distribution"></i></div><small data-i18n="metricDistributionFoot">KL / JS · Perplexity · Calibration</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-robustness">⟡</div><span class="metric-index">04</span><h4 data-i18n="metricRobustness">Safety &amp; robustness</h4><p data-i18n="metricRobustnessDesc">Does the model remain reliable under adversarial and edge cases?</p><div class="metric-bar"><i class="metric-fill metric-fill-robustness"></i></div><small data-i18n="metricRobustnessFoot">Stress tests · Policy checks · Failure modes</small></article>
           </div>
           <div class="board-footnote"><span class="board-footnote-icon">✳</span><span data-i18n="boardDisclaimer">This framework is illustrative. Bars are not scores or test results. OpenHeretic will not publish rankings without reproducible evidence.</span></div>
         </div>
@@ -284,7 +279,7 @@
             <div class="result-divider"></div>
             <div class="result-row"><span data-i18n="weightFloor">Weight-only lower bound</span><strong id="result-floor">7.0 GB</strong></div>
             <div class="result-row"><span data-i18n="reserveAdded">Additional allowance</span><strong id="result-reserve">6.7 GB</strong></div>
-            <div class="result-bar"><i id="result-bar-fill" style="width:51.3%"></i></div>
+            <div class="result-bar"><progress id="result-bar-fill" max="100" value="51.3" aria-hidden="true"></progress></div>
             <div class="result-caveat"><span class="caveat-icon">!</span><span data-i18n="resultCaveat">This is not a compatibility guarantee. Measure your exact model, context length, batch size, software stack, and workload before renting or buying hardware.</span></div>
           </aside>
         </div>
@@ -322,21 +317,10 @@
   <footer class="site-footer">
     <div class="container footer-main">
       <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M21 3.8 35.9 12.4v17.2L21 38.2 6.1 29.6V12.4L21 3.8Z" stroke="currentColor" stroke-width="1.5"/><path d="M21 11.3 29.4 16.1v9.8L21 30.7l-8.4-4.8v-9.8L21 11.3Z" stroke="currentColor" stroke-width="1.5"/></svg></span><span class="brand-name">OPEN<span>HERETIC</span><small data-i18n="brandTagline">MODEL BEHAVIOR RESEARCH</small></span></a>
-      <div class="footer-description"><p data-i18n="footerDesc">An independent directory of model behavior research and related tools.</p><span data-i18n="footerMotto">Check sources. Share methods. Reproduce results.</span></div>
-      <div class="footer-links"><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a><a href="#research" data-i18n="navResearch">Research</a><a href="#evaluation" data-i18n="navEvaluation">Evaluation</a><a href="#principles" data-i18n="navTrust">Trust &amp; principles</a></div>
+      <div class="footer-description"><p data-i18n="footerDesc">An independent directory of model behavior research and related tools.</p><span data-i18n="footerMotto">Check sources. Share methods. Reproduce results.</span><div class="footer-contact"><span data-i18n="contactLabel">CONTACT</span><a href="mailto:llm@openheretic.com">llm@openheretic.com</a></div></div>
+      <div class="footer-links"><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a><a href="#research" data-i18n="navResearch">Research</a><a href="#evaluation" data-i18n="navEvaluation">Evaluation</a><a href="#principles" class="footer-purpose-link"><span data-i18n="purposeLink">Our purpose</span><span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="container footer-bottom"><span>© <span id="year">2026</span> OpenHeretic. <span data-i18n="footerRights">Independent project.</span></span><span class="footer-disclaimer" data-i18n="footerDisclaimer">Not affiliated with or endorsed by the original Heretic project or its maintainers.</span><a href="#top" class="back-top" aria-label="Back to top" data-i18n-aria-label="backTop">↑</a></div>
-    <section class="container source-notes" aria-labelledby="sources-heading">
-      <div class="source-notes-heading">
-        <h2 id="sources-heading" data-i18n="sourceHeading">FACT SOURCES</h2>
-        <p data-i18n="sourcesChecked">Sources checked 02 Dec 2026</p>
-      </div>
-      <ul class="source-notes-list">
-        <li><a href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener noreferrer"><span class="source-index">01</span><span data-i18n="sourceHeretic">Heretic archive notice · Issue #601</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/Oathbreaker-AI/oathburn" target="_blank" rel="noopener noreferrer"><span class="source-index">02</span><span data-i18n="sourceOathburn">Oathburn repository</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/elder-plinius/OBLITERATUS" target="_blank" rel="noopener noreferrer"><span class="source-index">03</span><span data-i18n="sourceObliteratus">OBLITERATUS repository</span><span class="source-arrow" aria-hidden="true">↗</span></a></li>
-      </ul>
-    </section>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

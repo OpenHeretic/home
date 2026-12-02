@@ -1,6 +1,6 @@
 # OpenHeretic website — validation report
 
-**Build:** v1.0.1 static website package
+**Build:** v1.0.2 static website package
 
 **Validation date:** 2026-12-02
 
@@ -11,15 +11,17 @@
 | HTML parse | PASS | Parsed with Python HTMLParser |
 | JavaScript syntax | PASS | `node --check assets/app.js` |
 | CSS syntax | PASS | Parsed with tinycss2; 0 top-level parse errors |
-| Translation completeness | PASS | All 163 HTML text, placeholder, and accessible-label references exist in both locale dictionaries (181 keys per locale) |
-| HTML IDs | PASS | 33 IDs; no duplicates |
+| Translation completeness | PASS | All 158 HTML text, placeholder, and accessible-label references exist in both locale dictionaries (178 keys per locale) |
+| HTML IDs | PASS | 32 IDs; no duplicates |
 | Internal anchors | PASS | No missing in-page targets |
 | Local asset references | PASS | CSS, JS, favicon, and social image exist |
 | Light-theme contrast sample | PASS | Muted text, all palette accents, and primary-button labels meet 4.5:1 (minimum 4.52:1) |
 | Local HTTP smoke test | PASS | `/`, CSS, JS, favicon, social card, robots.txt, sitemap.xml all returned HTTP 200 |
 | Interaction smoke test | PASS | Lightweight DOM harness checked calculator bounds and error states, localized control labels, Escape/focus behavior, and filter state |
-| Footer and announcement links | PASS | Source labels and top announcement link resolve in both locales; all source URLs and the `#principles` target are present |
+| Footer content | PASS | Purpose link resolves to `#principles` in both locales; contact email uses a mailto link; source notes are not displayed |
 | Published domain | PASS | `https://www.openheretic.com/` returned HTTP 200 over HTTPS |
+| Security policy | PASS | Content Security Policy restricts scripts, styles, fonts, objects, base URLs, and form targets; Referrer Policy disables referrer disclosure |
+| Inline execution surface | PASS | No inline styles or executable inline scripts; calculator bar uses native progress value; external new-tab links use `noopener noreferrer` |
 
 ## Not completed in this environment
 
