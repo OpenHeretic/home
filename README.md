@@ -33,14 +33,13 @@ Then open <http://localhost:8000>. You can also open `index.html` directly, but 
 
 Launch scripts are available for Windows (`START-WINDOWS.bat`) and macOS / Linux (`START-MAC-LINUX.command`). Both require Python 3. Keep the terminal open while the server is running; press `Ctrl+C` to stop it. If port 8000 is in use, start the server on another port, for example `python -m http.server 8080`.
 
-## Deploy to Cloudflare Pages
+## Deploy to GitHub Pages
 
-1. Connect this repository to Cloudflare Pages.
-2. Leave the build command empty.
-3. Set the build output directory to `/`.
-4. Deploy.
+1. In repository settings, open **Pages** and select **GitHub Actions** as the deployment source.
+2. Push to `main`; the included workflow publishes the repository root.
+3. Check the workflow run for the published URL.
 
-No environment variables or server-side runtime are required.
+The site requires no build step, environment variables, or server-side runtime. Configure a custom domain and its DNS separately if needed.
 
 ## Content and limitations
 
@@ -61,7 +60,7 @@ These sources were checked when the site content was prepared. Project status, l
 
 ## Before launch
 
-- Confirm the domain's DNS settings and Cloudflare Pages configuration.
+- Confirm the GitHub Pages configuration and any custom-domain DNS settings.
 - Set up a real submission process before inviting community project listings.
 - Add a data review process before expanding the directory.
 - Check accessibility and performance on the deployed site.
