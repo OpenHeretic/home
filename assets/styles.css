@@ -35,6 +35,12 @@ html[data-theme="light"] .button-primary:hover{background:var(--accent);filter:b
 .footer-email>span:first-child,.footer-email .contact-arrow{color:var(--accent)}
 .footer-purpose-link{display:flex;align-items:center;gap:6px}
 .footer-purpose-link span:last-child{color:var(--accent)}
+.arrow-glyph{font-family:"DM Sans",sans-serif;font-variant-emoji:text;font-style:normal;font-weight:600;line-height:1;letter-spacing:0}
+.button-arrow{display:inline-grid;place-items:center;width:1.1em;height:1.1em;font-size:1.2em}
+.text-link .arrow-glyph,.card-link .arrow-glyph,.footer-purpose-link .arrow-glyph,.closing-actions .arrow-glyph{font-size:1.15em}
+.project-arrow{width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.7;flex:none}
+.item-mark{width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--accent);opacity:.65}
+.metric-icon .arrow-glyph{display:block;font-size:1.05em}
 .metric-fill-behavior{width:78%}
 .metric-fill-capability{width:88%}
 .metric-fill-distribution{width:66%}
