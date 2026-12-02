@@ -50,3 +50,119 @@ html:lang(zh) h1{font-size:clamp(38px,4vw,54px);line-height:1.3}
 html:lang(zh) .hero-lead{font-size:16px;line-height:1.9}
 html:lang(zh) .section-heading h2{font-size:clamp(34px,3.7vw,48px);line-height:1.35}
 @media(max-width:600px){h1{font-size:clamp(39px,10.5vw,52px);line-height:1.14}.hero-lead{font-size:15px;line-height:1.8}.section-heading h2{font-size:clamp(32px,8.8vw,42px);line-height:1.28}html:lang(zh) h1{font-size:clamp(34px,9vw,44px);line-height:1.38}html:lang(zh) .hero-lead{font-size:15px;line-height:1.9}html:lang(zh) .section-heading h2{font-size:clamp(30px,8vw,38px);line-height:1.4}.footer-email{min-height:42px;font-size:12px}}
+
+:root{--reading-size:clamp(1rem,.97rem + .18vw,1.125rem)}
+body{font-size:var(--reading-size);line-height:1.75}
+.announcement,.announcement-link{font-size:.75rem}
+.desktop-nav a,.mobile-nav a{font-size:.8125rem}
+.language-switch,.lang-btn{font-size:.75rem}
+.palette-select{font-size:.75rem}
+.eyebrow,.section-index,.tool-label{font-size:.6875rem}
+h1{font-size:clamp(2.875rem,4.2vw + 1.2rem,4.75rem);line-height:1.12}
+.hero-lead{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);line-height:1.8}
+.button{min-height:44px;padding-inline:18px;font-size:.875rem}
+.hero-proofline{font-size:.75rem}
+.visual-label{font-size:.625rem}
+.caption-kicker{font-size:.625rem}
+.visual-caption strong{font-size:1rem}
+.hero-bottom{font-size:.6875rem}
+.ticker-inner>span,.ticker-items{font-size:.6875rem}
+.section-heading h2{font-size:clamp(2.375rem,3.2vw + 1rem,3.75rem);line-height:1.2}
+.heading-aside p,.section-intro{font-size:1rem;line-height:1.8}
+.text-link{min-height:44px;font-size:.875rem}
+.directory-title{font-size:.6875rem}
+.search-box{height:46px}
+.search-box input{font-size:1rem}
+.filter-btn{min-height:44px;padding-inline:12px;font-size:.8125rem}
+.project-topline{font-size:.6875rem}
+.project-card>p{font-size:.9375rem;line-height:1.75}
+.tag-row span,.research-tags span{font-size:.6875rem}
+.project-meta small{font-size:.6875rem}
+.project-meta strong{font-size:.8125rem;line-height:1.5}
+.card-link{min-height:44px;font-size:.8125rem}
+.directory-note{font-size:.875rem;line-height:1.7}
+.empty-state span{font-size:.875rem}
+.feature-kicker{font-size:.625rem}
+.research-feature>p,.research-item p{font-size:.9375rem;line-height:1.75}
+.research-item h3{font-size:1.125rem;line-height:1.4}
+.evaluation-metric h4{font-size:.9375rem}
+.evaluation-metric p{font-size:.875rem;line-height:1.7}
+.evaluation-metric small{font-size:.75rem;line-height:1.6}
+.board-footnote{font-size:.8125rem;line-height:1.7}
+.methodology-points span{font-size:.75rem}
+.calculator-heading h3{font-size:1.5rem}
+.field-group label{font-size:.875rem}
+.field-group select,.field-group input[type=number]{height:46px;padding-inline:12px;font-size:1rem}
+.calculator-note p,.result-caveat{font-size:.875rem;line-height:1.75}
+.result-caption{font-size:.8125rem}
+.result-row{font-size:.875rem}
+.range-labels{font-size:.75rem}
+.principle-card h3{font-size:1.0625rem}
+.principle-card p,.audit-levels p{font-size:.875rem;line-height:1.75}
+.audit-status-list span{font-size:.75rem}
+.closing-copy .section-index{font-size:.6875rem}
+.closing-copy p{font-size:.9375rem;line-height:1.8}
+.footer-description p{font-size:.875rem;line-height:1.75}
+.footer-links a{min-height:44px;display:flex;align-items:center;font-size:.8125rem}
+.footer-bottom{font-size:.75rem;line-height:1.7}
+.toast,.field-error{font-size:.875rem}
+
+@media(max-width:1050px){
+  .desktop-nav a{font-size:.75rem}
+}
+
+@media(max-width:850px){
+  .project-meta strong{font-size:.75rem}
+}
+
+@media(max-width:600px){
+  .announcement-inner{font-size:.6875rem;line-height:1.6}
+  .announcement-link{font-size:.6875rem}
+  .brand-name{font-size:.8125rem}
+  .brand-name small{font-size:.5rem}
+  .icon-button,.palette-select,.lang-btn{min-height:40px}
+  .eyebrow{font-size:.625rem}
+  h1{font-size:clamp(2.5625rem,10vw,3.25rem);line-height:1.18}
+  html:lang(zh) h1{font-size:clamp(2.25rem,9vw,2.875rem);line-height:1.4}
+  .hero-lead,html:lang(zh) .hero-lead{font-size:1.0625rem;line-height:1.85}
+  .button{font-size:.8125rem}
+  .hero-proofline{font-size:.6875rem;line-height:1.6}
+  .visual-label{font-size:.5625rem}
+  .visual-caption strong{font-size:.9375rem}
+  .caption-kicker{font-size:.5625rem}
+  .hero-bottom{font-size:.6875rem}
+  .ticker-items{font-size:.6875rem}
+  .section-index{font-size:.6875rem}
+  .section-heading h2{font-size:clamp(2.1875rem,8vw,2.875rem);line-height:1.28}
+  html:lang(zh) .section-heading h2{font-size:clamp(2.0625rem,7.5vw,2.625rem);line-height:1.4}
+  .heading-aside p,.section-intro{font-size:.9375rem;line-height:1.8}
+  .directory-title{font-size:.625rem}
+  .filter-group{flex-wrap:wrap;overflow:visible}
+  .filter-btn{font-size:.8125rem}
+  .project-topline{font-size:.6875rem}
+  .project-card>p{font-size:.9375rem}
+  .project-meta strong{font-size:.75rem}
+  .directory-note{font-size:.8125rem}
+  .research-item h3{font-size:1rem}
+  .research-item p{font-size:.875rem}
+  .evaluation-metric{padding:18px 13px}
+  .evaluation-metric h4{font-size:.875rem}
+  .evaluation-metric p{font-size:.8125rem;min-height:0}
+  .evaluation-metric small{font-size:.75rem}
+  .board-footnote{font-size:.75rem}
+  .methodology-points span{font-size:.75rem}
+  .calculator-heading h3{font-size:1.25rem}
+  .field-group label{font-size:.8125rem}
+  .field-group select,.field-group input[type=number]{height:46px;font-size:1rem}
+  .range-labels{font-size:.6875rem}
+  .calculator-note p,.result-caveat{font-size:.8125rem}
+  .result-row{font-size:.8125rem}
+  .principle-card h3{font-size:1rem}
+  .principle-card p,.audit-levels p{font-size:.8125rem}
+  .audit-status-list span{font-size:.75rem}
+  .closing-copy h2{font-size:clamp(2.25rem,8vw,2.75rem);line-height:1.2}
+  .closing-copy p{font-size:.875rem}
+  .footer-description p{font-size:.8125rem}
+  .footer-bottom{font-size:.75rem}
+  .footer-email{font-size:.8125rem}
+}
