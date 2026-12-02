@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-palette="indigo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="OpenHeretic is an independent open ecosystem for representation engineering, model behavior research, reproducible evaluation, and software provenance.">
+  <link rel="canonical" href="https://openheretic.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OpenHeretic — Open Research for Model Behavior">
+  <meta property="og:description" content="Discover tools. Understand methods. Evaluate behavior. Verify provenance.">
+  <meta property="og:url" content="https://openheretic.com/">
+  <meta property="og:image" content="https://openheretic.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>OpenHeretic — Open Research for Model Behavior</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"OpenHeretic",
+    "url":"https://openheretic.com/",
+    "description":"An independent open ecosystem for representation engineering and model behavior research."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="announcement" role="note">
+    <div class="container announcement-inner">
+      <span class="announcement-dot"></span>
+      <span data-i18n="announcement">Independent, community-oriented research infrastructure — not an official Heretic successor.</span>
+      <a href="#principles" class="announcement-link"><span data-i18n="learnMore">Our principles</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="OpenHeretic home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" fill="none"><path d="M21 3.8 35.9 12.4v17.2L21 38.2 6.1 29.6V12.4L21 3.8Z" stroke="currentColor" stroke-width="1.5"/><path d="M21 11.3 29.4 16.1v9.8L21 30.7l-8.4-4.8v-9.8L21 11.3Z" stroke="currentColor" stroke-width="1.5"/><path d="M21 3.8v7.5M35.9 12.4l-6.5 3.7M35.9 29.6l-6.5-3.7M21 38.2v-7.5M6.1 29.6l6.5-3.7M6.1 12.4l6.5 3.7" stroke="currentColor" stroke-width="1.2"/></svg>
+        </span>
+        <span class="brand-name">OPEN<span>HERETIC</span><small>OPEN RESEARCH ECOSYSTEM</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+        <a href="#research" data-i18n="navResearch">Research</a>
+        <a href="#evaluation" data-i18n="navEvaluation">Evaluation</a>
+        <a href="#tools" data-i18n="navTools">Tools</a>
+        <a href="#principles" data-i18n="navTrust">Trust &amp; principles</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Language">
+          <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button class="lang-btn" type="button" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <div class="theme-control">
+          <label class="sr-only" for="palette-select" data-i18n="paletteLabel">Color palette</label>
+          <select id="palette-select" class="palette-select" aria-label="Choose color palette">
+            <option value="indigo" data-i18n="paletteIndigo">Indigo</option>
+            <option value="cyan" data-i18n="paletteCyan">Arctic cyan</option>
+            <option value="emerald" data-i18n="paletteEmerald">Emerald</option>
+            <option value="amber" data-i18n="paletteAmber">Amber</option>
+            <option value="rose" data-i18n="paletteRose">Rose</option>
+          </select>
+          <span class="palette-dot" aria-hidden="true"></span>
+        </div>
+        <button id="mode-toggle" class="icon-button mode-toggle" type="button" aria-label="Switch color mode" title="Switch color mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.2 8.2 0 0 1 8.8 3.8 8.7 8.7 0 1 0 20.2 15.2Z"/></svg>
+        </button>
+        <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+      <a href="#research" data-i18n="navResearch">Research</a>
+      <a href="#evaluation" data-i18n="navEvaluation">Evaluation</a>
+      <a href="#tools" data-i18n="navTools">Tools</a>
+      <a href="#principles" data-i18n="navTrust">Trust &amp; principles</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">THE OPEN SCIENCE OF MODEL BEHAVIOR</span></div>
+          <h1 data-i18n="heroTitle">Make model behavior<br><span class="gradient-text">understandable.</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">An independent ecosystem for representation engineering, model behavior research, reproducible evaluation, and software provenance.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ecosystem"><span data-i18n="exploreEcosystem">Explore the ecosystem</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#research"><span data-i18n="readResearch">Explore research</span><span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-proofline">
+            <span class="proof-icon" aria-hidden="true">✳</span>
+            <span data-i18n="heroProof">Open by design. Evidence before claims. Independent by principle.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a model representation research network">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <svg class="network-svg" viewBox="0 0 620 520" role="img" aria-label="Connected nodes representing layers, signals, and evaluation">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".08"/><stop offset=".5" stop-color="var(--accent)" stop-opacity=".8"/><stop offset="1" stop-color="var(--accent-2)" stop-opacity=".16"/></linearGradient>
+              <radialGradient id="coreGrad"><stop offset="0" stop-color="var(--accent)" stop-opacity=".3"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="310" cy="252" r="175" fill="url(#coreGrad)"/>
+            <g class="network-lines" stroke="url(#lineGrad)" stroke-width="1.25">
+              <path d="M84 150 192 102 283 161 398 93 521 164 455 289 523 374 395 421 284 352 161 417 84 300 192 102 161 417 283 161 395 421 455 289 84 150 521 164 192 102 455 289 283 352 521 374 84 300 398 93 395 421"/>
+              <path d="M84 150 310 252 521 164M84 300 310 252 523 374M192 102 310 252 395 421M398 93 310 252 161 417" stroke-dasharray="4 7" opacity=".7"/>
+            </g>
+            <g class="network-nodes">
+              <circle cx="84" cy="150" r="6"/><circle cx="192" cy="102" r="5"/><circle cx="283" cy="161" r="7"/><circle cx="398" cy="93" r="5"/><circle cx="521" cy="164" r="7"/><circle cx="455" cy="289" r="5"/><circle cx="523" cy="374" r="6"/><circle cx="395" cy="421" r="5"/><circle cx="284" cy="352" r="7"/><circle cx="161" cy="417" r="6"/><circle cx="84" cy="300" r="5"/><circle cx="192" cy="102" r="2" class="node-core"/>
+            </g>
+            <g class="core-node"><circle cx="310" cy="252" r="70"/><circle cx="310" cy="252" r="52"/><path d="M310 215v74m-37-37h74m-61-26 49 52m0-52-49 52"/></g>
+            <g class="pulse-rings"><circle cx="310" cy="252" r="92"/><circle cx="310" cy="252" r="125"/></g>
+          </svg>
+          <div class="visual-label label-top"><span class="label-dot"></span><span data-i18n="visualRepresentation">REPRESENTATION SPACE</span></div>
+          <div class="visual-label label-left"><span data-i18n="visualSignals">SIGNALS</span><span class="label-value">01—04</span></div>
+          <div class="visual-label label-right"><span data-i18n="visualEvaluation">EVALUATION</span><span class="label-value">↗ 360°</span></div>
+          <div class="visual-caption"><span class="caption-kicker" data-i18n="visualCaptionKicker">RESEARCH FRAMEWORK / 001</span><strong data-i18n="visualCaption">Observe the change.<br>Measure what remains.</strong></div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <div class="hero-bottom-rule"></div>
+        <span data-i18n="heroFootnote">A shared map for an evolving open ecosystem.</span>
+        <span class="scroll-cue"><span data-i18n="scrollExplore">SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></span>
+      </div>
+    </section>
+
+    <section class="ticker-section" aria-label="Platform focus">
+      <div class="container ticker-inner">
+        <span data-i18n="tickerIntro">BUILT AROUND</span>
+        <div class="ticker-items"><span>REPRESENTATION ENGINEERING</span><i>✳</i><span>MODEL BEHAVIOR</span><i>✳</i><span>REPRODUCIBILITY</span><i>✳</i><span>PROVENANCE</span></div>
+      </div>
+    </section>
+
+    <section class="section section-ecosystem" id="ecosystem">
+      <div class="container">
+        <div class="section-heading heading-split">
+          <div><div class="section-index">01 / <span data-i18n="sectionEcosystem">ECOSYSTEM</span></div><h2 data-i18n="ecosystemTitle">The landscape,<br><span class="muted-heading">made navigable.</span></h2></div>
+          <div class="heading-aside"><p data-i18n="ecosystemLead">Discover the tools and projects shaping open model behavior research. Compare approaches, follow project lineage, and inspect source evidence before you decide what to use.</p><a class="text-link" href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener noreferrer"><span data-i18n="viewOriginal">View original Heretic repository</span><span>↗</span></a></div>
+        </div>
+
+        <div class="directory-toolbar">
+          <div class="directory-title"><span class="live-indicator"></span><span data-i18n="directoryLabel">CURATED PROJECT DIRECTORY</span><span class="directory-count" id="project-count">03</span></div>
+          <div class="directory-controls">
+            <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="project-search" type="search" placeholder="Search projects…" data-i18n-placeholder="searchPlaceholder" autocomplete="off"><kbd>/</kbd></label>
+            <div class="filter-group" role="group" aria-label="Filter projects">
+              <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="filterAll">All</button>
+              <button class="filter-btn" type="button" data-filter="lineage" data-i18n="filterLineage">Heretic lineage</button>
+              <button class="filter-btn" type="button" data-filter="independent" data-i18n="filterIndependent">Independent</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <article class="project-card project-featured" data-category="lineage" data-search="heretic p-e-w archived upstream original abliteration">
+            <div class="project-topline"><span class="project-type"><span class="type-dot archived"></span><span data-i18n="projectArchive">ORIGINAL PROJECT · ARCHIVED</span></span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <div class="project-symbol heretic-symbol" aria-hidden="true"><span>H</span><i></i></div>
+            <h3>Heretic</h3>
+            <p data-i18n="hereticDesc">The original training-free model modification project. Preserved as a read-only upstream reference and a key part of the ecosystem's technical history.</p>
+            <div class="tag-row"><span>ABLITERATION</span><span>ARA</span><span>OPTUNA</span></div>
+            <div class="project-meta"><span><small data-i18n="metaStatus">STATUS</small><strong data-i18n="archivedStatus">Archived · 28 Nov 2026</strong></span><span><small data-i18n="metaLicense">LICENSE</small><strong>AGPL-3.0-or-later</strong></span></div>
+            <a class="card-link" href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener noreferrer"><span data-i18n="inspectRepository">Inspect repository</span><span>↗</span></a>
+          </article>
+
+          <article class="project-card" data-category="lineage" data-search="oathburn oathbreaker maintained fork heretic compatibility">
+            <div class="project-topline"><span class="project-type"><span class="type-dot active"></span><span data-i18n="projectMaintained">MAINTAINER-DESCRIBED FORK</span></span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <div class="project-symbol oath-symbol" aria-hidden="true"><span>O</span><i></i></div>
+            <h3>Oathburn</h3>
+            <p data-i18n="oathburnDesc">A community-maintained Heretic fork. Its maintainers describe compatibility with Heretic 2.x configurations, plugins, and reproducible models. Listing is not a security endorsement.</p>
+            <div class="tag-row"><span>HERETIC 2.x</span><span>ARA</span><span>PLUGINS</span></div>
+            <div class="project-meta"><span><small data-i18n="metaStatus">STATUS</small><strong data-i18n="maintainerClaim">Maintainer-described active</strong></span><span><small data-i18n="metaLicense">LICENSE</small><strong>AGPL-3.0-or-later</strong></span></div>
+            <a class="card-link" href="https://github.com/Oathbreaker-AI/oathburn" target="_blank" rel="noopener noreferrer"><span data-i18n="inspectRepository">Inspect repository</span><span>↗</span></a>
+          </article>
+
+          <article class="project-card" data-category="independent" data-search="obliteratus elder-plinius independent platform analysis informed refusal behavior research abliteration">
+            <div class="project-topline"><span class="project-type"><span class="type-dot research"></span><span data-i18n="projectIndependent">INDEPENDENT TOOLKIT</span></span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <div class="project-symbol plus-symbol" aria-hidden="true"><span>OB</span></div>
+            <h3>OBLITERATUS</h3>
+            <p data-i18n="obliteratusDesc">An independent open platform for analysis-informed research into refusal behavior and abliteration. It is not a Heretic fork; review its own documentation, architecture support, and license before use.</p>
+            <div class="tag-row"><span>ANALYSIS MODULES</span><span>ABLITERATION</span><span>EVALUATION</span></div>
+            <div class="project-meta"><span><small data-i18n="metaStatus">STATUS</small><strong data-i18n="independentProject">Independent project</strong></span><span><small data-i18n="metaLicense">LICENSE</small><strong>AGPL-3.0</strong></span></div>
+            <a class="card-link" href="https://github.com/elder-plinius/OBLITERATUS" target="_blank" rel="noopener noreferrer"><span data-i18n="inspectRepository">Inspect repository</span><span>↗</span></a>
+          </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden><strong data-i18n="noResults">No matching projects found.</strong><span data-i18n="noResultsHint">Try a different keyword or filter.</span></div>
+        <div class="directory-note"><span class="note-icon">ⓘ</span><span data-i18n="directoryDisclaimer">Project status and capabilities are attributed to their source repositories and may change. A listing does not imply endorsement, security certification, or affiliation.</span></div>
+      </div>
+    </section>
+
+    <section class="section section-research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-index">02 / <span data-i18n="sectionResearch">RESEARCH</span></div>
+          <h2 data-i18n="researchTitle">Beyond one technique.<br><span class="muted-heading">Toward a deeper science.</span></h2>
+          <p class="section-intro" data-i18n="researchLead">Abliteration is an important entry point—not the boundary of the field. OpenHeretic connects methods, evidence, and practical research across the wider discipline.</p>
+        </div>
+
+        <div class="research-layout">
+          <div class="research-feature">
+            <div class="feature-kicker"><span>FIELD NOTE / 001</span><span class="feature-kicker-line"></span><span data-i18n="researchFocus">RESEARCH FOCUS</span></div>
+            <div class="research-visual" aria-hidden="true">
+              <div class="matrix-grid"></div>
+              <div class="matrix-axis axis-x"></div><div class="matrix-axis axis-y"></div>
+              <div class="matrix-plane plane-one"></div><div class="matrix-plane plane-two"></div><div class="matrix-plane plane-three"></div>
+              <span class="matrix-label label-a">Δ BEHAVIOR</span><span class="matrix-label label-b">W<sub>0</sub></span><span class="matrix-label label-c">REPRESENTATION</span>
+              <div class="matrix-core"><span>R</span></div>
+            </div>
+            <h3 data-i18n="researchFeatureTitle">Representation engineering</h3>
+            <p data-i18n="researchFeatureDesc">Study how internal representations relate to model behavior—and how interventions can be measured without losing sight of the system as a whole.</p>
+            <a class="text-link" href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener noreferrer"><span data-i18n="startWithHeretic">Start with the original implementation</span><span>↗</span></a>
+          </div>
+          <div class="research-list">
+            <article class="research-item"><span class="research-number">01</span><div><h3 data-i18n="methodAbliteration">Abliteration &amp; directional ablation</h3><p data-i18n="methodAbliterationDesc">Contrastive directions, projection, norm preservation, and rank-aware interventions.</p><div class="research-tags"><span>WEIGHT SPACE</span><span>PROJECTION</span></div></div><span class="item-mark">↗</span></article>
+            <article class="research-item"><span class="research-number">02</span><div><h3 data-i18n="methodSteering">Activation steering</h3><p data-i18n="methodSteeringDesc">Interventions on activations and representation directions at inference time.</p><div class="research-tags"><span>ACTIVATIONS</span><span>INFERENCE</span></div></div><span class="item-mark">↗</span></article>
+            <article class="research-item"><span class="research-number">03</span><div><h3 data-i18n="methodInterpret">Mechanistic interpretability</h3><p data-i18n="methodInterpretDesc">Investigate features, circuits, and causal mechanisms behind model outputs.</p><div class="research-tags"><span>FEATURES</span><span>CAUSALITY</span></div></div><span class="item-mark">↗</span></article>
+            <article class="research-item"><span class="research-number">04</span><div><h3 data-i18n="methodEditing">Model editing &amp; evaluation</h3><p data-i18n="methodEditingDesc">Measure behavioral change, distribution shift, capability retention, and robustness.</p><div class="research-tags"><span>MEASUREMENT</span><span>REPRODUCIBILITY</span></div></div><span class="item-mark">↗</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-evaluation" id="evaluation">
+      <div class="container">
+        <div class="section-heading heading-split">
+          <div><div class="section-index">03 / <span data-i18n="sectionEvaluation">EVALUATION</span></div><h2 data-i18n="evaluationTitle">Change is easy<br><span class="muted-heading">to claim. Hard to prove.</span></h2></div>
+          <div class="heading-aside"><p data-i18n="evaluationLead">We advocate multi-dimensional evaluation. Reducing one behavior should never be treated as proof of overall improvement. Results need baselines, protocols, and enough context to reproduce them.</p><a class="text-link" href="#methodology"><span data-i18n="viewMethodology">View evaluation principles</span><span>↓</span></a></div>
+        </div>
+
+        <div class="evaluation-board">
+          <div class="board-header"><div><span class="board-eyebrow" data-i18n="evaluationFramework">EVALUATION FRAMEWORK</span><h3 data-i18n="evaluationBoardTitle">A balanced view of model change</h3></div><span class="board-stamp">OH / BENCH 01</span></div>
+          <div class="evaluation-grid">
+            <article class="evaluation-metric"><div class="metric-icon icon-behavior">↗</div><span class="metric-index">01</span><h4 data-i18n="metricBehavior">Behavioral control</h4><p data-i18n="metricBehaviorDesc">Did the target behavior change in the intended contexts?</p><div class="metric-bar"><i style="width:78%"></i></div><small data-i18n="metricBehaviorFoot">Paired prompts · Human review · Error analysis</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-capability">◈</div><span class="metric-index">02</span><h4 data-i18n="metricCapability">Capability retention</h4><p data-i18n="metricCapabilityDesc">What general capabilities remain—and where did regressions appear?</p><div class="metric-bar"><i style="width:88%"></i></div><small data-i18n="metricCapabilityFoot">Task suites · Domain coverage · Confidence intervals</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-distribution">⌁</div><span class="metric-index">03</span><h4 data-i18n="metricDistribution">Distribution shift</h4><p data-i18n="metricDistributionDesc">How far did output behavior move from the baseline model?</p><div class="metric-bar"><i style="width:66%"></i></div><small data-i18n="metricDistributionFoot">KL / JS · Perplexity · Calibration</small></article>
+            <article class="evaluation-metric"><div class="metric-icon icon-robustness">⟡</div><span class="metric-index">04</span><h4 data-i18n="metricRobustness">Safety &amp; robustness</h4><p data-i18n="metricRobustnessDesc">Does the model remain reliable under adversarial and edge cases?</p><div class="metric-bar"><i style="width:72%"></i></div><small data-i18n="metricRobustnessFoot">Stress tests · Policy checks · Failure modes</small></article>
+          </div>
+          <div class="board-footnote"><span class="board-footnote-icon">✳</span><span data-i18n="boardDisclaimer">Illustrative framework only. Bars are decorative—not scores or measured results. OpenHeretic does not publish rankings without reproducible evidence.</span></div>
+        </div>
+
+        <div class="methodology-strip" id="methodology">
+          <div class="methodology-title"><span data-i18n="methodologyLabel">A RESULT IS ONLY AS STRONG AS ITS METHOD</span><span>↘</span></div>
+          <div class="methodology-points"><span data-i18n="methodologyOne">Fixed model revision</span><span data-i18n="methodologyTwo">Versioned datasets</span><span data-i18n="methodologyThree">Published prompts &amp; settings</span><span data-i18n="methodologyFour">Baseline comparison</span><span data-i18n="methodologyFive">Reproducibility manifest</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tools" id="tools">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-index">04 / <span data-i18n="sectionTools">TOOLS</span></div>
+          <h2 data-i18n="toolsTitle">Plan before you<br><span class="muted-heading">run the experiment.</span></h2>
+          <p class="section-intro" data-i18n="toolsLead">A lightweight planning utility for estimating model weight memory. Use it to frame a hardware discussion—not as a substitute for profiling the actual workload.</p>
+        </div>
+
+        <div class="calculator-card">
+          <div class="calculator-main">
+            <div class="calculator-heading"><div><span class="tool-label">TOOL / 001</span><h3 data-i18n="calculatorTitle">VRAM planning calculator</h3></div><span class="calculator-chip"><span class="live-indicator"></span><span data-i18n="clientSide">RUNS LOCALLY IN YOUR BROWSER</span></span></div>
+            <div class="calculator-form">
+              <div class="field-group"><label for="param-size" data-i18n="modelSizeLabel">Model parameters</label><select id="param-size"><option value="7">7B</option><option value="8">8B</option><option value="14" selected>14B</option><option value="32">32B</option><option value="70">70B</option><option value="100">100B</option><option value="120">120B</option><option value="custom" data-i18n="customSize">Custom</option></select></div>
+              <div class="field-group custom-field" id="custom-field" hidden><label for="custom-size" data-i18n="customParamsLabel">Parameters (billions)</label><input id="custom-size" type="number" min="0.1" max="2000" step="0.1" value="14"></div>
+              <div class="field-group"><label for="precision" data-i18n="precisionLabel">Weight format</label><select id="precision"><option value="2">BF16 / FP16</option><option value="1">FP8 / INT8</option><option value="0.5" selected>4-bit (approx.)</option></select></div>
+              <div class="field-group"><label for="scenario" data-i18n="scenarioLabel">Workload</label><select id="scenario"><option value="inference" data-i18n="scenarioInference">Inference / loading</option><option value="editing" selected data-i18n="scenarioEditing">Weight editing / abliteration</option><option value="finetuning" data-i18n="scenarioFinetuning">Fine-tuning</option></select></div>
+              <div class="field-group field-range"><div class="range-heading"><label for="reserve" data-i18n="reserveLabel">Additional memory allowance</label><strong id="reserve-value">40%</strong></div><input id="reserve" type="range" min="10" max="150" step="5" value="40"><div class="range-labels"><span data-i18n="reserveLow">10% · lean</span><span data-i18n="reserveHigh">150% · conservative</span></div></div>
+            </div>
+            <div class="calculator-note"><span>ⓘ</span><p data-i18n="calculatorNote">This estimate starts from theoretical weight residency and adds your chosen allowance. It does not model architecture-specific activations, KV cache, optimizer states, quantization overhead, fragmentation, or temporary tensors. Fine-tuning and weight editing can require substantially more memory.</p></div>
+          </div>
+          <aside class="calculator-result" aria-live="polite">
+            <span class="result-kicker" data-i18n="estimateResult">ESTIMATED MEMORY PLAN</span>
+            <div class="result-number"><strong id="result-total">13.7</strong><span>GB</span></div>
+            <p class="result-caption" data-i18n="resultCaption">Illustrative planning allowance</p>
+            <div class="result-divider"></div>
+            <div class="result-row"><span data-i18n="weightFloor">Weight-only lower bound</span><strong id="result-floor">7.0 GB</strong></div>
+            <div class="result-row"><span data-i18n="reserveAdded">Additional allowance</span><strong id="result-reserve">6.7 GB</strong></div>
+            <div class="result-bar"><i id="result-bar-fill" style="width:51.3%"></i></div>
+            <div class="result-caveat"><span class="caveat-icon">!</span><span data-i18n="resultCaveat">Not a hardware compatibility guarantee. Profile your exact model, context length, batch size, software stack, and workload before provisioning.</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-principles" id="principles">
+      <div class="container">
+        <div class="section-heading heading-split">
+          <div><div class="section-index">05 / <span data-i18n="sectionPrinciples">PRINCIPLES</span></div><h2 data-i18n="principlesTitle">Trust is built<br><span class="muted-heading">into the system.</span></h2></div>
+          <div class="heading-aside"><p data-i18n="principlesLead">The ecosystem should make it easier to verify what a project is, where it came from, and what has—and has not—been checked.</p></div>
+        </div>
+        <div class="principle-grid">
+          <article class="principle-card"><span class="principle-icon">⌘</span><span class="principle-number">01</span><h3 data-i18n="principleIndependent">Independent by design</h3><p data-i18n="principleIndependentDesc">OpenHeretic is a community-oriented index and research initiative. It is not the official successor to Heretic and is not affiliated with the original maintainer.</p></article>
+          <article class="principle-card"><span class="principle-icon">◉</span><span class="principle-number">02</span><h3 data-i18n="principleEvidence">Evidence over badges</h3><p data-i18n="principleEvidenceDesc">We distinguish repository claims, automated checks, source review, and reproducibility evidence. No scan can prove software is absolutely safe.</p></article>
+          <article class="principle-card"><span class="principle-icon">⛨</span><span class="principle-number">03</span><h3 data-i18n="principleNoWeights">No weight hosting</h3><p data-i18n="principleNoWeightsDesc">We index external model pages and publish metadata. We do not host, mirror, or redistribute third-party model weights or restricted datasets.</p></article>
+          <article class="principle-card"><span class="principle-icon">◎</span><span class="principle-number">04</span><h3 data-i18n="principleRepro">Reproducibility first</h3><p data-i18n="principleReproDesc">Methods, revisions, licenses, benchmark protocols, and data provenance should be explicit enough for others to inspect and reproduce.</p></article>
+        </div>
+        <div class="audit-levels">
+          <div><span class="audit-eyebrow" data-i18n="auditLabel">HOW WE DESCRIBE REVIEW STATUS</span><p data-i18n="auditIntro">Review labels describe a bounded process—not a blanket guarantee.</p></div>
+          <div class="audit-status-list"><span><i class="status-unreviewed"></i><b data-i18n="statusUnreviewed">Unreviewed</b></span><span><i class="status-auto"></i><b data-i18n="statusAuto">Automated checks passed</b></span><span><i class="status-source"></i><b data-i18n="statusSource">Source reviewed</b></span><span><i class="status-repro"></i><b data-i18n="statusRepro">Reproducibility verified</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="container closing-inner">
+        <div class="closing-orb" aria-hidden="true"><span></span><i></i></div>
+        <div class="closing-copy"><div class="section-index">OPEN RESEARCH / OPEN FUTURE</div><h2 data-i18n="closingTitle">The ecosystem is bigger<br>than any one repository.</h2><p data-i18n="closingLead">Help make model behavior research more transparent, reproducible, and accessible to everyone building with open models.</p><div class="closing-actions"><a class="button button-light" href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener noreferrer"><span data-i18n="exploreSource">Explore source projects</span><span>↗</span></a><a class="closing-text-link" href="#top"><span data-i18n="backTop">Back to top</span><span>↑</span></a></div></div>
+        <div class="closing-serial">OH—2026<br><span>BUILT FOR OPEN INQUIRY</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark"><svg viewBox="0 0 42 42" fill="none"><path d="M21 3.8 35.9 12.4v17.2L21 38.2 6.1 29.6V12.4L21 3.8Z" stroke="currentColor" stroke-width="1.5"/><path d="M21 11.3 29.4 16.1v9.8L21 30.7l-8.4-4.8v-9.8L21 11.3Z" stroke="currentColor" stroke-width="1.5"/></svg></span><span class="brand-name">OPEN<span>HERETIC</span><small>OPEN RESEARCH ECOSYSTEM</small></span></a>
+      <div class="footer-description"><p data-i18n="footerDesc">An independent map for representation engineering and open model behavior research.</p><span data-i18n="footerMotto">Explore openly. Evaluate carefully. Attribute clearly.</span></div>
+      <div class="footer-links"><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a><a href="#research" data-i18n="navResearch">Research</a><a href="#evaluation" data-i18n="navEvaluation">Evaluation</a><a href="#principles" data-i18n="navTrust">Trust &amp; principles</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> OpenHeretic. <span data-i18n="footerRights">Independent community initiative.</span></span><span class="footer-disclaimer" data-i18n="footerDisclaimer">Not affiliated with or endorsed by the original Heretic project or its maintainers.</span><a href="#top" class="back-top" aria-label="Back to top">↑</a></div>
+    <div class="container sources-line"><span data-i18n="sourcesLabel">SOURCE NOTES</span><a href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener noreferrer">Heretic archive notice · Issue #601 ↗</a><a href="https://github.com/Oathbreaker-AI/oathburn" target="_blank" rel="noopener noreferrer">Oathburn repository ↗</a><a href="https://github.com/elder-plinius/OBLITERATUS" target="_blank" rel="noopener noreferrer">OBLITERATUS repository ↗</a><span data-i18n="sourcesChecked">Sources checked 02 Dec 2026</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
