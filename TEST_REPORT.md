@@ -1,6 +1,7 @@
 # OpenHeretic website — validation report
 
-**Build:** v1.0 static website package  
+**Build:** v1.0.0 static website package
+
 **Validation date:** 2026-12-02
 
 ## Completed checks
@@ -10,15 +11,17 @@
 | HTML parse | PASS | Parsed with Python HTMLParser |
 | JavaScript syntax | PASS | `node --check assets/app.js` |
 | CSS syntax | PASS | Parsed with tinycss2; 0 top-level parse errors |
-| Translation completeness | PASS | All 141 HTML i18n / placeholder references exist in both locale dictionaries (153 keys per locale) |
-| HTML IDs | PASS | 31 IDs; no duplicates |
+| Translation completeness | PASS | All 160 HTML text, placeholder, and accessible-label references exist in both locale dictionaries (176 keys per locale) |
+| HTML IDs | PASS | 32 IDs; no duplicates |
 | Internal anchors | PASS | No missing in-page targets |
 | Local asset references | PASS | CSS, JS, favicon, and social image exist |
+| Light-theme contrast sample | PASS | Muted text, all palette accents, and primary-button labels meet 4.5:1 (minimum 4.52:1) |
 | Local HTTP smoke test | PASS | `/`, CSS, JS, favicon, social card, robots.txt, sitemap.xml all returned HTTP 200 |
+| Interaction smoke test | PASS | Lightweight DOM harness checked calculator bounds and error states, localized control labels, Escape/focus behavior, and filter state |
 
 ## Not completed in this environment
 
-A real browser end-to-end run (visual screenshot, interaction automation, and viewport overflow measurement) was attempted with the installed headless Chromium, but navigation was blocked by the runtime's browser administration policy (`ERR_BLOCKED_BY_ADMINISTRATOR`) for both local HTTP and `file://` URLs. This is an environment limitation, not a reported application test pass. Run the browser checks after downloading or deploying the package.
+A real browser end-to-end run (visual screenshot, interaction automation, and viewport overflow measurement) is not available in this environment. The interaction smoke test uses a lightweight DOM harness and does not verify browser rendering or responsive overflow. Run the browser checks after downloading or deploying the package.
 
 ## Manual acceptance checklist
 
