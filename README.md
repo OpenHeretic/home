@@ -19,7 +19,7 @@ It includes:
 - Research, evaluation, and project provenance notes
 - SEO metadata, a favicon, and social preview images
 
-The site has no build step, server-side code, tracking scripts, or third-party runtime dependencies.
+The site has no build step, server-side code, tracking scripts, or third-party JavaScript dependencies. Web fonts are loaded from Google Fonts.
 
 ## Run locally
 
@@ -40,6 +40,10 @@ Launch scripts are available for Windows (`START-WINDOWS.bat`) and macOS / Linux
 3. Check the workflow run for the published URL.
 
 The site requires no build step, environment variables, or server-side runtime. Configure a custom domain and its DNS separately if needed.
+
+## Contact
+
+For inquiries, email [llm@openheretic.com](mailto:llm@openheretic.com).
 
 ## Content and limitations
 

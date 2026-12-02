@@ -1,6 +1,6 @@
 # OpenHeretic website — validation report
 
-**Build:** v1.0.2 static website package
+**Build:** v1.0.3 release candidate
 
 **Validation date:** 2026-12-02
 
@@ -18,8 +18,10 @@
 | Light-theme contrast sample | PASS | Muted text, all palette accents, and primary-button labels meet 4.5:1 (minimum 4.52:1) |
 | Local HTTP smoke test | PASS | `/`, CSS, JS, favicon, social card, robots.txt, sitemap.xml all returned HTTP 200 |
 | Interaction smoke test | PASS | Lightweight DOM harness checked calculator bounds and error states, localized control labels, Escape/focus behavior, and filter state |
-| Footer content | PASS | Purpose link resolves to `#principles` in both locales; contact email uses a mailto link; source notes are not displayed |
-| Published domain | PASS | `https://www.openheretic.com/` returned HTTP 200 over HTTPS |
+| Footer content | PASS | Purpose link resolves to `#principles` in both locales; contact email uses a mailto link; tribute statement is localized; source notes are not displayed |
+| Typography and locale wiring | PASS | Chinese-specific styles use a locale-range selector matching `zh-CN`; Noto Sans SC is loaded and responsive heading scales are defined |
+| Contact localization | PASS | The email label switches between English and Chinese; the address is presented as a dedicated mail link |
+| Published domain | PASS | `https://openheretic.com/` redirects to `https://www.openheretic.com/`; the site returns HTTP 200 over HTTPS |
 | Security policy | PASS | Content Security Policy restricts scripts, styles, fonts, objects, base URLs, and form targets; Referrer Policy disables referrer disclosure |
 | Inline execution surface | PASS | No inline styles or executable inline scripts; calculator bar uses native progress value; external new-tab links use `noopener noreferrer` |
 
